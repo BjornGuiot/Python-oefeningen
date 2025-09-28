@@ -1,0 +1,20 @@
+my_tuple = ("Routing", "Switching", "SD-WAN", "BGP", "Loadbalancing", "Cybersecurity")
+my_tuple_int = (9)
+my_tuple_int2 = (1,2,9)
+my_tuple_str = ("EHB")
+
+print(type(my_tuple))
+print(type(my_tuple_int))
+print(type(my_tuple_int2))
+print(type(my_tuple_str))
+#my_tuple_int2.add(5)
+print(my_tuple_int2)
+print(len(my_tuple_int2))
+print(5 in my_tuple_int2)
+print(2 in my_tuple_int2)
+del my_tuple_int2
+
+print(len(my_tuple))
+print(my_tuple[0])
+print(my_tuple[5])
+print(my_tuple.index("SD-WAN"))

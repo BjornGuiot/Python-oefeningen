@@ -1,0 +1,11 @@
+zin = "Python programmeren is leuk"
+print(type(zin))
+print(zin.index("p"))
+print(zin.count("o"))
+print(zin.find("leren"))
+print(zin.lower())
+print(zin.upper())
+print(zin.startswith("Py"))
+print(zin.endswith("leuk"))
+print(zin.replace("leuk", "fantastisch"))
+print(len(zin))
